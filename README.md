@@ -50,7 +50,7 @@ Aqui voce tambem pode baixar meu [CV]()
     title="cobol"
     width="45px"
     style="padding-right: 15px;"
-	src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cobol/cobol-original.svg"
+	src="cobol-original.svg"
 />
 
 </br>
@@ -58,10 +58,10 @@ Aqui voce tambem pode baixar meu [CV]()
 
 <img
     align="right"
-    alt="cobol"
-    title="cobol"
+    alt="yellow-duck"
+    title="yellow-duck"
     width="45px"
-	src="./baby_duck.svg"
+	src="./baby_duck-waves.svg"
 />
 
 
