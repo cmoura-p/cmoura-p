@@ -1,0 +1,94 @@
+# 🙋‍♀️ Hi, I'm Claudia Pickett
+
+[ Para versao em Portugues clique aqui](README.md)
+
+**`Computer Science`** \
+**`Student at 42 Porto`**
+
+Welcome to my profile. I'm Brazilian, originally from Rio de Janeiro, but with a Bahian heart. I currently live in Porto, Portugal, and study at 42, a computer science school originating in France that operates 24/7 on a peer-to-peer system.
+
+I'm passionate about the logical challenges of code development.
+
+I share more of my knowledge through my [LinkedIn](https://www.linkedin.com/in/claudia-m-pickett/)
+
+---
+### 🤖 Languages ​​and Technologies
+
+<img
+align="left"
+alt="cobol"
+title="cobol"
+width="45px"
+style="padding-right: 15px;"
+src="cobol-original.svg"
+/>
+<img
+align="left"
+alt="CPP"
+title="CPP"
+width="40px"
+style="padding-right: 15px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg"
+/>
+<img
+align="left"
+alt="csharp"
+title="csharp"
+width="40px"
+style="padding-right: 15px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg"
+/>
+<img
+align="left"
+alt="Linux"
+title="Linux"
+width="45px"
+style="padding-right: 10px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg"
+/>
+<img
+align="left"
+alt="Angular"
+title="Angular"
+width="40px"
+style="padding-right: 15px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg"
+/>
+
+</br>
+</br>
+
+## My Portfolio
+
+<img
+align="right"
+alt="yellow-duck"
+title="yellow-duck"
+width="45px"
+src="./baby_duck-waves.svg"
+/>
+
+Here you will find the projects I have developed in Common Core 42
+
+---
+
+|Project Links | Tools | Concepts | Description |
+|---|---|---|---|
+| **RANK 04** |
+|[C++ modules](https://github.com/cmoura-p/cpp)| C++ Language, Makefile | Object-Oriented Programming, Abstraction, Encapsulation, Inheritance, Polymorphism | The goal of this project is to introduce Object-Oriented Programming. There are five modules with several exercises, each introducing different concepts. All modules follow the C++98 standard. |
+|[cub3D](https://github.com/cmoura-p/cub3D)| C Language, Minilibx, Makefile | Textures, Sprites, Graphics and Raycasting | This project is about creating a 2D game with the view of a 3D game using raycasting. Done in partnership with [Brendon Santos](https://github.com/brendondon) |
+| **RANK 03** |
+|[minishell](https://github.com/cmoura-p/minishell)| C Language, Makefile | Command-line interface, Tokenization, Binary tree, Built-ins, Pipes, Heredoc | The goal of this project is to create a simplified version of Bash. Made in partnership with [Brendon Santos](https://github.com/brendondon) |
+[Philosophers](https://github.com/cmoura-p/Philosophers)| C Language, Makefile | Concurrency, Multithreading, Multiprocessing, Mutexes | In this project, we learned concepts about process concurrency (multithreading). We learned how to create threads and explore the use of mutexes |
+**RANK 02** |
+[minitalk](https://github.com/cmoura-p/minitalk)| C Language, Makefile | Signal, Bitwise, PID | The goal of this project is to create a small program that works with data exchange using UNIX signals. |
+[so_long](https://github.com/cmoura-p/so_long)| C Language, Minilibx, Makefile | Textures, Sprites, Graphics | This is a project where we have our first contact with minilibx to create a 2D game |
+|[push_swap](https://github.com/cmoura-p/push_swap)| C Language, Makefile | Algorithm Construction, Sorting Algorithm, Data Sorting Optimization | This project involves sorting data in a stack, using the fewest possible moves from a specific set of operations |
+| **RANK 01** |
+|[Born2beroot](https://github.com/cmoura-p/Born2beroot)| Debian OS, VirtualBox, Shell scripting, Snapshot | System Administration, Virtualization, Networking | The goal of this project is to create a virtual machine using VirtualBox from specific instructions |
+|[get_next_line](https://github.com/cmoura-p/get_next_line)| C Language | File Descriptor (FD), BUFFER_SIZE | This project consists of creating a function that returns a line read from a file descriptor with a size defined in BUFFER_SIZE |
+[ft_printf](https://github.com/cmoura-p/ft_printf)| C Language, Makefile | Implementation of Variadic Functions | The task of this project is to reimplement the printf() function with the main objective of learning how to handle a variable number of arguments |
+**RANK 00** |
+[Libft](https://github.com/cmoura-p/Libft)| C Language, Makefile | Static Library | This project aims to understand how the functions of the C language standard library work. The main task is to recode some of these functions, as well as create other utility functions that will be used throughout the course in 42 |
+
+---

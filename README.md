@@ -1,4 +1,6 @@
 # 🙋‍♀️ Ola, eu sou Cláudia Pickett
+[ for English version click here](README_en.md)
+
 
 **`Ciência da Computação`** \
 **`Aluna da 42 Porto`**
