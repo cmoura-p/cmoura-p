@@ -1,12 +1,11 @@
-# 🙋‍♀️ Claudia Moura Pickett
+# 🙋‍♀️ Ola, eu sou a Cláudia Moura Pickett
 
-**`Desenvolvimento de Código`** \
+**`Ciencia da Computacao`** \
 **`Aluna da 42 Porto`**
 
-Me chamo Claudia, sou brasileira natural do Rio de Janeiro mas baiana de coração. Atualmente moro em Portugal, no Porto e estudo na 42, uma escola de informática nascida na França que funciona 7/24 em sistema peer-to-peer.\
-Sou apaixonada pelos desafios logicos dos desenvolvimentos de codigo.\
-Compartilho um pouco mais do meu conhecimento através do meu [LinkedIn](https://www.linkedin.com/in/claudia-m-pickett/)\
-Aqui voce tambem pode baixar meu [CV]()
+Bem vindos ao meu perfil. Eu sou brasileira natural do Rio de Janeiro mas baiana de coração. Atualmente moro em Portugal, no Porto e estudo na 42, uma escola de informática nascida na França que funciona 7/24 em sistema peer-to-peer.\
+Sou apaixonada pelos desafios lógicos dos desenvolvimentos de código.\
+Compartilho um pouco mais do meu conhecimento através do meu [LinkedIn](https://www.linkedin.com/in/claudia-m-pickett/)
 
 ---
 ### 🤖 Linguagens e Tecnologias
@@ -59,8 +58,8 @@ Aqui voce tambem pode baixar meu [CV]()
 
 <img
     align="right"
-    alt="cobol"
-    title="cobol"
+    alt="yellow-duck"
+    title="yellow-duck"
     width="45px"
 	src="./baby_duck-waves.svg"
 />
@@ -69,23 +68,23 @@ Aqui voce vai encontrar os projetos que tenho desenvolvido no Common Core da 42
 
 ---
 
-|Project link | Tools | Notions | Description|
+|Link dos Projetos | Ferramentas | Coneitos | Descrição |
 |---|---|---|---|
 | **RANK 04** |
-|[C++ modules](https://github.com/cmoura-p/cpp)| C++ language, Makefile | Object-Oriented Programming, Abstraction, Encapsulation, Inheritance, Polymorphism  | The objective of these modules is to give an introduction to Object-Oriented Programming. In order to keep things simple, the modules follow the C++98 standard. |
-|[cub3D](https://github.com/marianaobmorais/cub3d)| C language, Minilibx, Makefile | Graphics in C, Textures, sprites, Raycasting engine | This project is inspired by the world-famous Wolfsteind 3D game, where we recreated the dynamic view inside a maze with sprites, minimap and moving doors. Done in partnership with [José Júnior](https://github.com/joseevilasio) |
+|[C++ modules](https://github.com/cmoura-p/cpp)| Linguagem C++, Makefile | Programação Orientada a Objeto, Abstração, Encapsulamento, Herança, Polimorfismo | O objetivo deste projeto é introduzir a Programação Orientada a Objetos. São cinco módulos com vários exercícios onde cada um introduz diferentes conceitos. Todos os módulos seguem o padrão C++98. |
+|[cub3D](https://github.com/cmoura-p/cub3D)| Linguagem C, Minilibx, Makefile | Texturas, Sprites, Gráficos e Raycasting | Esse projeto é sobre criar um jogo 2D com a visão de um jogo 3D utilizando o recurso do raycasting. Feito em parceria com [Brendon Santos](https://github.com/brendondon) |
 | **RANK 03** |
-|[minishell](https://github.com/marianaobmorais/minishell)| C language, Makefile | Command Line Interface, Tokenization, Abstract Syntax Tree, UNIX processes, File Descriptors, Redirections, Pipes, Heredoc | This project objective is to create a simplified version of Bourne-Again Shell (Bash). Done in partnership with [José Júnior](https://github.com/joseevilasio) |
-|[philosophers](https://github.com/marianaobmorais/philosophers)| C language, Makefile | Concurrent programming, Multithreading, Multiprocessing, Mutexes, Semaphores | This project encompasses the basics of threading a UNIX process |
+|[minishell](https://github.com/cmoura-p/minishell)| Linguagem C, Makefile | Interface de linha de comando, Tokenização, Árvore binária, Built-ins, Pipes, Heredoc | O objetivo deste projeto é criar uma versão simplificada do Bash. Feito em parceria com [Brendon Santos](https://github.com/brendondon) |
+|[Philosophers](https://github.com/cmoura-p/Philosophers)| Linguagem C, Makefile | Concorrência, Multithreading, Multiprocessamento, Mutexes | Neste projeto, aprendemos conceitos sobre concorrência de processos (multithreading). Aprendemos como criar threads e a explorar o uso de mutexes |
 | **RANK 02** |
-|[pipex](https://github.com/marianaobmorais/pipex)| C language, Makefile | Redirections and Pipes, UNIX processes, Heredoc | This is an introductory project for the bigger UNIX projects later in the cursus |
-|[so_long](https://github.com/marianaobmorais/so_long)| C language, Minilibx, Makefile | Graphics in C, Textures and sprites  | This is a dungeon-crawler-like 2D game |
-|[push_swap](https://github.com/marianaobmorais/push_swap)| C language, Makefile | Sorting algorithms, Algorithm implementation, Optimized data sorting | This project involves sorting data on a stack, with the smallest number of moves and with a limited set of operations |
+|[minitalk](https://github.com/cmoura-p/minitalk)| Linguagem C, Makefile | Signal, Bitwise, PID | O objetivo deste projeto é criar um pequeno programa que trabalhe com troca de dados usando sinais UNIX. |
+|[so_long](https://github.com/cmoura-p/so_long)| Linguagem C, Minilibx, Makefile | Texturas, Sprites, Gráficos | Este é um projeto onde temos nosso primeiro contato com a minilibx para criação de um jogo 2D |
+|[push_swap](https://github.com/cmoura-p/push_swap)| Linguagem C, Makefile | Construção de algoritmo, Algoritmo de ordenação, Optimização de ordenação de dados | Este projeto envolve a ordenação de dados em uma pilha, com o menor número de movimentos possíveis a partir de um conjunto específico de operações |
 | **RANK 01** |
-|[borntoberoot](https://github.com/marianaobmorais/borntoberoot)| Debian OS, Oracle VirtualBox, Shell scripting | Network, System administration, Virtualization | This project task is to set up a machine in a VirtualBox under specific instructions |
-|[get_next_line](https://github.com/marianaobmorais/get_next_line)| C language | Read function, File Descriptors | This project objective is to write a function to read content, line by line from diverse File Descriptors |
-|[ft_printf](https://github.com/marianaobmorais/ft_printf)| C language, Makefile | Variadic functions implementation | This project objective is to recode printf function |
+|[Born2beroot](https://github.com/cmoura-p/Born2beroot)| SO Debian, VirtualBox, Shell scripting, Snapshots | Administração de sistema, Virtualização, Networking | O objetivo deste projeto é criar uma máquina virtual utilizando o VirtualBox a partir de instruções específicas |
+|[get_next_line](https://github.com/cmoura-p/get_next_line)| Linguagem C | Descriptor de arquivo (FD), BUFFER_SIZE | Este projeto consiste em criar uma função que retorna uma linha lida de um descritor de arquivo com um tamanho definido em BUFFER_SIZE|
+|[ft_printf](https://github.com/cmoura-p/ft_printf)| Linguagem C, Makefile | Implementação de Variadic functions | A tarefa deste projeto é reimplementar a função printf() com o objetivo principal de aprender a lidar com um número variável de argumentos |
 | **RANK 00** |
-|[libft](https://github.com/marianaobmorais/libft)| C language, Makefile | Static library, Makefile | This project task was to recode some functions of the C standard library as well as some other utility functions that will be used during your whole 42 cursus |
+|[Libft](https://github.com/cmoura-p/Libft)| Linguagem C, Makefile | Biblioteca estática | Este projeto visa compreender como funcionam as funções da biblioteca padrão da linguagem C. A tarefa principal é recodificar algumas dessas funções, bem como criar outras funções utilitárias que serão utilizadas ao longo de todo o curso na 42 |
 
 ---
