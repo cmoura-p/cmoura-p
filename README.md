@@ -1,5 +1,4 @@
-# 🙋‍♀️ Ola, eu sou Cláudia Pickett
-[ for English version click here](README_en.md)
+# 🙋‍♀️ Ola, eu sou Cláudia Pickett | [English version click here](README_en.md)
 
 
 **`Ciência da Computação`** \
