@@ -1,6 +1,10 @@
 # 🙋‍♀️ Hi, I'm Claudia Pickett
 
-[ Para versao em Portugues clique aqui](README.md)
+<div align="right">
+
+[ 🇧🇷 Português](README.md)
+
+</div>
 
 **`Computer Science`** \
 **`Student at 42 Porto`**
