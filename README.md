@@ -1,7 +1,7 @@
 # 🙋‍♀️ Ola, eu sou Cláudia Pickett 
 <div align="right">
 
-[ ​🇺🇸 English](README_en.md)
+[ ​🇬🇧 English](README_en.md)
 
 </div>
 
