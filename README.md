@@ -1,6 +1,6 @@
-# 🙋‍♀️ Ola, eu sou a Cláudia Moura Pickett
+# 🙋‍♀️ Ola, eu sou Cláudia Moura
 
-**`Ciencia da Computacao`** \
+**`Ciência da Computação`** \
 **`Aluna da 42 Porto`**
 
 Bem vindos ao meu perfil. Eu sou brasileira natural do Rio de Janeiro mas baiana de coração. Atualmente moro em Portugal, no Porto e estudo na 42, uma escola de informática nascida na França que funciona 7/24 em sistema peer-to-peer.\
@@ -54,7 +54,7 @@ Compartilho um pouco mais do meu conhecimento através do meu [LinkedIn](https:/
 </br>
 </br>
 
-## Bem vindos ao meu portifolio
+## Meu portifólio
 
 <img
     align="right"
@@ -64,7 +64,7 @@ Compartilho um pouco mais do meu conhecimento através do meu [LinkedIn](https:/
 	src="./baby_duck-waves.svg"
 />
 
-Aqui voce vai encontrar os projetos que tenho desenvolvido no Common Core da 42
+Aqui você vai encontrar os projetos que tenho desenvolvido no Common Core da 42
 
 ---
 
@@ -79,9 +79,9 @@ Aqui voce vai encontrar os projetos que tenho desenvolvido no Common Core da 42
 | **RANK 02** |
 |[minitalk](https://github.com/cmoura-p/minitalk)| Linguagem C, Makefile | Signal, Bitwise, PID | O objetivo deste projeto é criar um pequeno programa que trabalhe com troca de dados usando sinais UNIX. |
 |[so_long](https://github.com/cmoura-p/so_long)| Linguagem C, Minilibx, Makefile | Texturas, Sprites, Gráficos | Este é um projeto onde temos nosso primeiro contato com a minilibx para criação de um jogo 2D |
-|[push_swap](https://github.com/cmoura-p/push_swap)| Linguagem C, Makefile | Construção de algoritmo, Algoritmo de ordenação, Optimização de ordenação de dados | Este projeto envolve a ordenação de dados em uma pilha, com o menor número de movimentos possíveis a partir de um conjunto específico de operações |
+|[push_swap](https://github.com/cmoura-p/push_swap)| Linguagem C, Makefile | Construção de algoritmo, Algoritmo de ordenação, Optimização de ordenação de dados | Este projeto envolve a ordenação de dados em uma pilha, utilizando o menor número de movimentos possíveis a partir de um conjunto específico de operações |
 | **RANK 01** |
-|[Born2beroot](https://github.com/cmoura-p/Born2beroot)| SO Debian, VirtualBox, Shell scripting, Snapshots | Administração de sistema, Virtualização, Networking | O objetivo deste projeto é criar uma máquina virtual utilizando o VirtualBox a partir de instruções específicas |
+|[Born2beroot](https://github.com/cmoura-p/Born2beroot)| SO Debian, VirtualBox, Shell scripting, Snapshot | Administração de sistema, Virtualização, Networking | O objetivo deste projeto é criar uma máquina virtual utilizando o VirtualBox a partir de instruções específicas |
 |[get_next_line](https://github.com/cmoura-p/get_next_line)| Linguagem C | Descriptor de arquivo (FD), BUFFER_SIZE | Este projeto consiste em criar uma função que retorna uma linha lida de um descritor de arquivo com um tamanho definido em BUFFER_SIZE|
 |[ft_printf](https://github.com/cmoura-p/ft_printf)| Linguagem C, Makefile | Implementação de Variadic functions | A tarefa deste projeto é reimplementar a função printf() com o objetivo principal de aprender a lidar com um número variável de argumentos |
 | **RANK 00** |
