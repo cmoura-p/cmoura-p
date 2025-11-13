@@ -1,4 +1,4 @@
-# 🙋‍♀️ Ola, eu sou Cláudia Moura
+# 🙋‍♀️ Ola, eu sou Cláudia Pickett
 
 **`Ciência da Computação`** \
 **`Aluna da 42 Porto`**
