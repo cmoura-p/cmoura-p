@@ -8,14 +8,20 @@
 
 </div>
 
-**`Computer Science`** \
-**`Student at 42 Porto`**
+**`Software Developer`** \
+**`42 Porto | Common Core Graduate`**
 
-Welcome to my profile. I'm Brazilian, originally from Rio de Janeiro, but with a Bahian heart. I currently live in Porto, Portugal, and study at 42, a computer science school originating in France that operates 24/7 on a peer-to-peer system.
+Welcome to my profile! I'm Brazilian, originally from Rio de Janeiro, but with a Bahian heart, currently living in Porto, Portugal.
 
-I'm passionate about the logical challenges of code development.
+My journey in technology began as a COBOL developer. After 20 years of running my own business, I returned to tech to embrace new challenges and explore modern software development.
 
-I share more of my knowledge through my [LinkedIn](https://www.linkedin.com/in/claudia-m-pickett/)
+I have completed the Common Core at 42 Porto, an innovative software engineering school based on project-based learning, peer collaboration and problem-solving.
+
+I'm particularly interested in backend development, software architecture and artificial intelligence. I'm passionate about the logical challenges of programming and believe that learning is a lifelong journey.
+
+Here, I share my projects, experiments and ongoing learning as I continue to grow as a software developer.
+
+Let's connect on [LinkedIn](https://www.linkedin.com/in/claudia-m-pickett/).
 
 ---
 ### 🤖 Languages ​​and Technologies
