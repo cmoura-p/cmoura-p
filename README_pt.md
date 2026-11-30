@@ -37,9 +37,28 @@ Vamos nos conectar no [LinkedIn](https://www.linkedin.com/in/claudia-m-pickett/)
 
 #### Frameworks e Bancos de Dados
 
+<p>
+  <img alt="FastAPI" title="FastAPI" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" />
+  &nbsp;&nbsp;&nbsp;
+  <img alt="SQLAlchemy" title="SQLAlchemy" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlalchemy/sqlalchemy-original.svg" />
+  &nbsp;&nbsp;&nbsp;
+  <img alt="MariaDB" title="MariaDB" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mariadb/mariadb-original.svg" />
+</p>
+
 #### Ferramentas e Infraestrutura
 
-</br>
+<p>
+  <img alt="Linux" title="Linux" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" />
+  &nbsp;&nbsp;&nbsp;
+  <img alt="Docker" title="Docker" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" />
+  &nbsp;&nbsp;&nbsp;
+  <img alt="Nginx" title="Nginx" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" />
+  &nbsp;&nbsp;&nbsp;
+  <img alt="Git" title="Git" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
+  &nbsp;&nbsp;&nbsp;
+  <img alt="GitHub" title="GitHub" width="40" src="https://skillicons.dev/icons?i=github&theme=light" />
+</p>
+
 </br>
 
 ## Meu portifólio
