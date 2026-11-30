@@ -6,12 +6,20 @@
 </div>
 
 
-**`Ciência da Computação`** \
-**`Aluna da 42 Porto`**
+**`Software Developer`** \
+**`42 Porto | Graduada no Common Core`**
 
-Bem vindos ao meu perfil. Eu sou brasileira natural do Rio de Janeiro mas baiana de coração. Atualmente moro em Portugal, no Porto e estudo na 42, uma escola de informática nascida na França que funciona 7/24 em sistema peer-to-peer.\
-Sou apaixonada pelos desafios lógicos dos desenvolvimentos de código.\
-Compartilho um pouco mais do meu conhecimento através do meu [LinkedIn](https://www.linkedin.com/in/claudia-m-pickett/)
+Bem-vindo ao meu perfil! Sou brasileira, carioca de origem, mas baiana de coração, atualmente vivendo no Porto, Portugal.
+
+Minha trajetória na tecnologia começou como desenvolvedora COBOL. Após 20 anos administrando meu próprio negócio, retornei à tecnologia para abraçar novos desafios e explorar o desenvolvimento de software moderno.
+
+Concluí o Common Core na 42 Porto, uma escola inovadora de engenharia de software baseada na aprendizagem por projetos, colaboração entre pares e resolução de problemas.
+
+Tenho especial interesse em desenvolvimento backend, arquitetura de software e inteligência artificial. Sou apaixonada pelos desafios lógicos da programação e acredito que aprender é uma jornada para toda a vida.
+
+Aqui, compartilho meus projetos, experiências práticas e aprendizado contínuo, enquanto continuo evoluindo como desenvolvedora de software.
+
+Vamos nos conectar no [LinkedIn](https://www.linkedin.com/in/claudia-m-pickett/)
 
 ---
 ### 🤖 Linguagens e Tecnologias
