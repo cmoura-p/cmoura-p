@@ -6,8 +6,8 @@
 </div>
 
 
-**`Software Developer`** \
-**`42 Porto | Graduada no Common Core`**
+**`Desenvolvedora de Software`** \
+**`42 Porto | Common Core Concluido`**
 
 Bem-vindo ao meu perfil! Sou brasileira, carioca de origem, mas baiana de coração, atualmente vivendo no Porto, Portugal.
 
