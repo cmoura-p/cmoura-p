@@ -24,46 +24,20 @@ Vamos nos conectar no [LinkedIn](https://www.linkedin.com/in/claudia-m-pickett/)
 ---
 ### 🤖 Linguagens e Tecnologias
 
-<img
-    align="left"
-    alt="cobol"
-    title="cobol"
-    width="45px"
-    style="padding-right: 15px;"
-	src="cobol-original.svg"
-/>
-<img
-    align="left"
-    alt="CPP"
-    title="CPP"
-    width="40px"
-    style="padding-right: 15px;"
-	src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg"
-/>
-<img
-    align="left"
-    alt="csharp"
-    title="csharp"
-    width="40px"
-    style="padding-right: 15px;"
-	src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg"
-/>
-<img
-	align="left"
-	alt="Linux"
-	title="Linux"
-	width="45px"
-	style="padding-right: 10px;"
-	src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg"
-/>
-<img
-	align="left"
-	alt="Angular"
-	title="Angular"
-	width="40px"
-	style="padding-right: 15px;"
-	src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg"
-/>
+#### Linguagens de Programação
+
+<p>
+  <img align="center" alt="COBOL" title="COBOL" width="40" src="./cobol-original.svg" />
+  <img align="center" alt="C" title="C" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" />
+  <img align="center" alt="C++" title="C++" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" />
+  <img align="center" alt="C#" title="C#" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" />
+  <img align="center" alt="Python" title="Python" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
+  <img align="center" alt="SQL" title="SQL" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" />
+</p>
+
+#### Frameworks e Bancos de Dados
+
+#### Ferramentas e Infraestrutura
 
 </br>
 </br>
