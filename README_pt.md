@@ -1,13 +1,12 @@
-# 🙋‍♀️ Ola, eu sou Cláudia Pickett
+# 🙋‍♀️ Olá, eu sou Cláudia Pickett
 <div align="right">
 
-[ ​🇺🇸 English](README.md)
+[ 🇺🇸 English](README.md)
 
 </div>
 
-
 **`Desenvolvedora de Software`** \
-**`42 Porto | Common Core Concluido`**
+**`42 Porto | Common Core Concluído`**
 
 Bem-vindo ao meu perfil! Sou brasileira, carioca de origem, mas baiana de coração, atualmente vivendo no Porto, Portugal.
 
@@ -19,7 +18,7 @@ Tenho especial interesse em desenvolvimento backend, arquitetura de software e i
 
 Aqui, compartilho meus projetos, experiências práticas e aprendizado contínuo, enquanto continuo evoluindo como desenvolvedora de software.
 
-Vamos nos conectar no [LinkedIn](https://www.linkedin.com/in/claudia-m-pickett/)
+Vamos nos conectar no [LinkedIn](https://www.linkedin.com/in/claudia-m-pickett/).
 
 ---
 ### 🤖 Linguagens e Tecnologias
@@ -61,37 +60,66 @@ Vamos nos conectar no [LinkedIn](https://www.linkedin.com/in/claudia-m-pickett/)
 
 </br>
 
-## Meu portifólio
+## Meu portfólio
 
 <img
-    align="right"
-    alt="yellow-duck"
-    title="yellow-duck"
-    width="45px"
-	src="./baby_duck-waves.svg"
+align="right"
+alt="yellow-duck"
+title="yellow-duck"
+width="45px"
+src="./baby_duck-waves.svg"
 />
 
-Aqui você vai encontrar os projetos que tenho desenvolvido no Common Core da 42
+Uma coleção de projetos desenvolvidos na 42 Porto e ao longo da minha jornada de aprendizado contínuo.
 
 ---
 
-|Link dos Projetos | Ferramentas | Coneitos | Descrição |
+### Projeto em Destaque
+
+**[DAKA — ft_transcendence](https://github.com/djunho/daka)**
+
+Uma plataforma full-stack para troca de artigos em segunda mão sem dinheiro.
+
+Python · FastAPI · React · TypeScript · MariaDB · Docker · WebSockets
+
+**Minhas contribuições:** Desenvolvimento backend, APIs REST, motor de negociações, comunicação em tempo real, backups automatizados e coordenação Scrum.
+
+### C e Programação de Sistemas
+
+|Project Links | Tools | Concepts | Description |
 |---|---|---|---|
-| **RANK 04** |
-|[C++ modules](https://github.com/cmoura-p/cpp)| Linguagem C++, Makefile | Programação Orientada a Objeto, Abstração, Encapsulamento, Herança, Polimorfismo | O objetivo deste projeto é introduzir a Programação Orientada a Objetos. São cinco módulos com vários exercícios onde cada um introduz diferentes conceitos. Todos os módulos seguem o padrão C++98. |
-|[cub3D](https://github.com/cmoura-p/cub3D)| Linguagem C, Minilibx, Makefile | Texturas, Sprites, Gráficos e Raycasting | Esse projeto é sobre criar um jogo 2D com a visão de um jogo 3D utilizando o recurso do raycasting. Feito em parceria com [Brendon Santos](https://github.com/brendondon) |
-| **RANK 03** |
-|[minishell](https://github.com/cmoura-p/minishell)| Linguagem C, Makefile | Interface de linha de comando, Tokenização, Árvore binária, Built-ins, Pipes, Heredoc | O objetivo deste projeto é criar uma versão simplificada do Bash. Feito em parceria com [Brendon Santos](https://github.com/brendondon) |
-|[Philosophers](https://github.com/cmoura-p/Philosophers)| Linguagem C, Makefile | Concorrência, Multithreading, Multiprocessamento, Mutexes | Neste projeto, aprendemos conceitos sobre concorrência de processos (multithreading). Aprendemos como criar threads e a explorar o uso de mutexes |
-| **RANK 02** |
-|[minitalk](https://github.com/cmoura-p/minitalk)| Linguagem C, Makefile | Signal, Bitwise, PID | O objetivo deste projeto é criar um pequeno programa que trabalhe com troca de dados usando sinais UNIX. |
-|[so_long](https://github.com/cmoura-p/so_long)| Linguagem C, Minilibx, Makefile | Texturas, Sprites, Gráficos | Este é um projeto onde temos nosso primeiro contato com a minilibx para criação de um jogo 2D |
-|[push_swap](https://github.com/cmoura-p/push_swap)| Linguagem C, Makefile | Construção de algoritmo, Algoritmo de ordenação, Optimização de ordenação de dados | Este projeto envolve a ordenação de dados em uma pilha, utilizando o menor número de movimentos possíveis a partir de um conjunto específico de operações |
-| **RANK 01** |
-|[Born2beroot](https://github.com/cmoura-p/Born2beroot)| SO Debian, VirtualBox, Shell scripting, Snapshot | Administração de sistema, Virtualização, Networking | O objetivo deste projeto é criar uma máquina virtual utilizando o VirtualBox a partir de instruções específicas |
-|[get_next_line](https://github.com/cmoura-p/get_next_line)| Linguagem C | Descriptor de arquivo (FD), BUFFER_SIZE | Este projeto consiste em criar uma função que retorna uma linha lida de um descritor de arquivo com um tamanho definido em BUFFER_SIZE|
-|[ft_printf](https://github.com/cmoura-p/ft_printf)| Linguagem C, Makefile | Implementação de Variadic functions | A tarefa deste projeto é reimplementar a função printf() com o objetivo principal de aprender a lidar com um número variável de argumentos |
-| **RANK 00** |
-|[Libft](https://github.com/cmoura-p/Libft)| Linguagem C, Makefile | Biblioteca estática | Este projeto visa compreender como funcionam as funções da biblioteca padrão da linguagem C. A tarefa principal é recodificar algumas dessas funções, bem como criar outras funções utilitárias que serão utilizadas ao longo de todo o curso na 42 |
+[Libft](https://github.com/cmoura-p/Libft)| C Language, Makefile | Static Library | This project aims to understand how the functions of the C language standard library work. The main task is to recode some of these functions, as well as create other utility functions that will be used throughout the course in 42 |
+[ft_printf](https://github.com/cmoura-p/ft_printf)| C Language, Makefile | Implementation of Variadic Functions | The task of this project is to reimplement the printf() function with the main objective of learning how to handle a variable number of arguments |
+|[get_next_line](https://github.com/cmoura-p/get_next_line)| C Language | File Descriptor (FD), BUFFER_SIZE | This project consists of creating a function that returns a line read from a file descriptor with a size defined in BUFFER_SIZE |
+|[push_swap](https://github.com/cmoura-p/push_swap)| C Language, Makefile | Algorithm Construction, Sorting Algorithm, Data Sorting Optimization | This project involves sorting data in a stack, using the fewest possible moves from a specific set of operations |
+[minitalk](https://github.com/cmoura-p/minitalk)| C Language, Makefile | Signal, Bitwise, PID | The goal of this project is to create a small program that works with data exchange using UNIX signals. |
+[so_long](https://github.com/cmoura-p/so_long)| C Language, Minilibx, Makefile | Textures, Sprites, Graphics | This is a project where we have our first contact with minilibx to create a 2D game |
+[Philosophers](https://github.com/cmoura-p/Philosophers)| C Language, Makefile | Concurrency, Multithreading, Multiprocessing, Mutexes | In this project, we learned concepts about process concurrency (multithreading). We learned how to create threads and explore the use of mutexes |
+|[minishell](https://github.com/cmoura-p/minishell)| C Language, Makefile | Command-line interface, Tokenization, Binary tree, Built-ins, Pipes, Heredoc | The goal of this project is to create a simplified version of Bash. Made in partnership with [Brendon Santos](https://github.com/brendondon) |
+|[cub3D](https://github.com/cmoura-p/cub3D)| C Language, Minilibx, Makefile | Textures, Sprites, Graphics and Raycasting | This project is about creating a 2D game with the view of a 3D game using raycasting. Done in partnership with [Brendon Santos](https://github.com/brendondon) |
+
+### C++ e Programação Orientada a Objetos
+
+|Project Links | Tools | Concepts | Description |
+|---|---|---|---|
+|[C++ modules](https://github.com/cmoura-p/cpp)| C++ Language, Makefile | Object-Oriented Programming, Abstraction, Encapsulation, Inheritance, Polymorphism | The goal of this project is to introduce Object-Oriented Programming. There are five modules with several exercises, each introducing different concepts. All modules follow the C++98 standard. |
+| [ft_irc](https://github.com/cmoura-p/ft_irc) | C++98, Makefile, Sockets TCP | Protocolo IRC, Parsing, Comunicação Cliente-Servidor | Este projeto em equipe consiste no desenvolvimento de um servidor IRC capaz de gerenciar múltiplos clientes e canais. Minha principal contribuição foi o parsing de comandos e a interpretação do protocolo IRC. |
+
+### Infraestrutura, Redes e DevOps
+
+|Project Links | Tools | Concepts | Description |
+|---|---|---|---|
+|[Born2beroot](https://github.com/cmoura-p/Born2beroot)| Debian OS, VirtualBox, Shell scripting, Snapshot | System Administration, Virtualization, Networking | The goal of this project is to create a virtual machine using VirtualBox from specific instructions |
+| [NetPractice](https://github.com/cmoura-p/NetPractice) | Simulador Interativo de Redes | TCP/IP, IPv4, Sub-redes, CIDR, Roteamento | Este projeto tem como objetivo compreender redes de computadores através de exercícios práticos de configuração e resolução de problemas. O repositório inclui um guia ilustrado original sobre redes. |
+| [Inception](https://github.com/cmoura-p/Inception) | Docker, Docker Compose, Nginx, MariaDB, WordPress, PHP-FPM, Makefile | Conteinerização, Orquestração de Serviços, Isolamento de Redes, Persistência de Dados, TLS | Este projeto envolve a construção de uma infraestrutura web com múltiplos containers, utilizando imagens Docker personalizadas, redes isoladas, volumes persistentes e comunicação segura através de HTTPS. |
+
+### Piscines e Formação Complementar
+
+| Formação | Tecnologias |
+|---|---|
+| [Piscine C](https://github.com/cmoura-p/42-Piscines/tree/main/Piscine-C) | C, Shell |
+| [Discovery Piscine](https://github.com/cmoura-p/42-Piscines/tree/main/Discovery-Piscine) | Desenvolvimento web |
+| [Piscine Python](https://github.com/cmoura-p/42-Piscines/tree/main/Piscine-Python) | Python |
+| Piscine PHP | PHP — em andamento, repositório privado |
 
 ---
