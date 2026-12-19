@@ -6,8 +6,6 @@
 
 </div>
 
-</div>
-
 **`Software Developer`** \
 **`42 Porto | Common Core Graduate`**
 
@@ -74,27 +72,56 @@ width="45px"
 src="./baby_duck-waves.svg"
 />
 
-Here you will find the projects I have developed in Common Core 42
+A collection of projects developed at 42 Porto and through my ongoing learning journey.
 
 ---
 
-|Project Links | Tools | Concepts | Description |
-|---|---|---|---|
-| **RANK 04** |
-|[C++ modules](https://github.com/cmoura-p/cpp)| C++ Language, Makefile | Object-Oriented Programming, Abstraction, Encapsulation, Inheritance, Polymorphism | The goal of this project is to introduce Object-Oriented Programming. There are five modules with several exercises, each introducing different concepts. All modules follow the C++98 standard. |
-|[cub3D](https://github.com/cmoura-p/cub3D)| C Language, Minilibx, Makefile | Textures, Sprites, Graphics and Raycasting | This project is about creating a 2D game with the view of a 3D game using raycasting. Done in partnership with [Brendon Santos](https://github.com/brendondon) |
-| **RANK 03** |
-|[minishell](https://github.com/cmoura-p/minishell)| C Language, Makefile | Command-line interface, Tokenization, Binary tree, Built-ins, Pipes, Heredoc | The goal of this project is to create a simplified version of Bash. Made in partnership with [Brendon Santos](https://github.com/brendondon) |
-[Philosophers](https://github.com/cmoura-p/Philosophers)| C Language, Makefile | Concurrency, Multithreading, Multiprocessing, Mutexes | In this project, we learned concepts about process concurrency (multithreading). We learned how to create threads and explore the use of mutexes |
-**RANK 02** |
-[minitalk](https://github.com/cmoura-p/minitalk)| C Language, Makefile | Signal, Bitwise, PID | The goal of this project is to create a small program that works with data exchange using UNIX signals. |
-[so_long](https://github.com/cmoura-p/so_long)| C Language, Minilibx, Makefile | Textures, Sprites, Graphics | This is a project where we have our first contact with minilibx to create a 2D game |
-|[push_swap](https://github.com/cmoura-p/push_swap)| C Language, Makefile | Algorithm Construction, Sorting Algorithm, Data Sorting Optimization | This project involves sorting data in a stack, using the fewest possible moves from a specific set of operations |
-| **RANK 01** |
-|[Born2beroot](https://github.com/cmoura-p/Born2beroot)| Debian OS, VirtualBox, Shell scripting, Snapshot | System Administration, Virtualization, Networking | The goal of this project is to create a virtual machine using VirtualBox from specific instructions |
-|[get_next_line](https://github.com/cmoura-p/get_next_line)| C Language | File Descriptor (FD), BUFFER_SIZE | This project consists of creating a function that returns a line read from a file descriptor with a size defined in BUFFER_SIZE |
-[ft_printf](https://github.com/cmoura-p/ft_printf)| C Language, Makefile | Implementation of Variadic Functions | The task of this project is to reimplement the printf() function with the main objective of learning how to handle a variable number of arguments |
-**RANK 00** |
-[Libft](https://github.com/cmoura-p/Libft)| C Language, Makefile | Static Library | This project aims to understand how the functions of the C language standard library work. The main task is to recode some of these functions, as well as create other utility functions that will be used throughout the course in 42 |
+### Featured Project
+
+**[DAKA — ft_transcendence](https://github.com/djunho/daka)**
+
+A full-stack marketplace for exchanging second-hand items without money.
+
+Python · FastAPI · React · TypeScript · MariaDB · Docker · WebSockets
+
+**My contributions:** Backend development, REST APIs, negotiation engine, real-time communication, automated backups and Scrum coordination.
+
+### C & Systems Programming
+
+| Project | Key concepts |
+|---|---|
+| [Libft](https://github.com/cmoura-p/Libft) | Standard library, memory management |
+| [ft_printf](https://github.com/cmoura-p/ft_printf) | Variadic functions, formatted output |
+| [get_next_line](https://github.com/cmoura-p/get_next_line) | File descriptors, buffering |
+| [push_swap](https://github.com/cmoura-p/push_swap) | Sorting algorithms, optimization |
+| [Minitalk](https://github.com/cmoura-p/minitalk) | UNIX signals, bitwise operations |
+| [so_long](https://github.com/cmoura-p/so_long) | 2D graphics, MiniLibX |
+| [Philosophers](https://github.com/cmoura-p/Philosophers) | Threads, mutexes, concurrency |
+| [Minishell](https://github.com/cmoura-p/minishell) | Parsing, processes, pipes, shell |
+| [cub3D](https://github.com/cmoura-p/cub3D) | Raycasting, graphics, map parsing |
+
+### C++ & Object-Oriented Programming
+
+| Project | Key concepts |
+|---|---|
+| [CPPModules](https://github.com/cmoura-p/CPPModules) | C++98, OOP, templates, STL — 10 modules |
+| [ft_irc](https://github.com/cmoura-p/ft_irc) | TCP sockets, epoll, IRC protocol |
+
+### Infrastructure, Networking & DevOps
+
+| Project | Key concepts |
+|---|---|
+| [Born2beroot](https://github.com/cmoura-p/Born2beroot) | Linux administration, virtualization, security |
+| [NetPractice](https://github.com/cmoura-p/NetPractice) | TCP/IP, subnetting, routing |
+| [Inception](https://github.com/cmoura-p/Inception) | Docker, Nginx, MariaDB, WordPress |
+
+### Piscines & Additional Training
+
+| Programme | Technologies |
+|---|---|
+| [Piscine C](https://github.com/cmoura-p/42-Piscines/tree/main/Piscine-C) | C, Shell |
+| [Discovery Piscine](https://github.com/cmoura-p/42-Piscines/tree/main/Discovery-Piscine) | Web development |
+| [Piscine Python](https://github.com/cmoura-p/42-Piscines/tree/main/Piscine-Python) | Python |
+| Piscine PHP | PHP — ongoing, private repository |
 
 ---
