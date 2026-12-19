@@ -105,15 +105,15 @@ Python · FastAPI · React · TypeScript · MariaDB · Docker · WebSockets
 |Project Links | Tools | Concepts | Description |
 |---|---|---|---|
 |[C++ modules](https://github.com/cmoura-p/cpp)| C++ Language, Makefile | Object-Oriented Programming, Abstraction, Encapsulation, Inheritance, Polymorphism | The goal of this project is to introduce Object-Oriented Programming. There are ten modules with several exercises, each introducing different concepts. All modules follow the C++98 standard. |
-| [ft_irc](https://github.com/cmoura-p/ft_irc) | TCP sockets, epoll, IRC protocol |
+| [ft_irc](https://github.com/cmoura-p/ft_irc) | C++98, Makefile, TCP Sockets | IRC Protocol, Parsing, Client-Server Communication | This group project consists of developing an IRC server capable of handling multiple clients and channels. My main contribution was command parsing and interpretation of the IRC protocol. |
 
 ### Infrastructure, Networking & DevOps
 
 |Project Links | Tools | Concepts | Description |
 |---|---|---|---|
 |[Born2beroot](https://github.com/cmoura-p/Born2beroot)| Debian OS, VirtualBox, Shell scripting, Snapshot | System Administration, Virtualization, Networking | The goal of this project is to create a virtual machine using VirtualBox from specific instructions |
-| [NetPractice](https://github.com/cmoura-p/NetPractice) | TCP/IP, subnetting, routing |
-| [Inception](https://github.com/cmoura-p/Inception) | Docker, Nginx, MariaDB, WordPress |
+| [NetPractice](https://github.com/cmoura-p/NetPractice) | Interactive Network Simulator | TCP/IP, IPv4, Subnetting, CIDR, Routing | This project focuses on understanding computer networks through practical configuration and troubleshooting exercises. The repository includes an original illustrated networking guide. |
+| [Inception](https://github.com/cmoura-p/Inception) | Docker, Docker Compose, Nginx, MariaDB, WordPress, PHP-FPM, Makefile | Containerization, Service Orchestration, Network Isolation, Data Persistence, TLS | This project involves building a multi-container web infrastructure using custom Docker images, isolated networks, persistent volumes and secure HTTPS communication. |
 
 ### Piscines & Additional Training
 
